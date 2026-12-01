@@ -1,4 +1,4 @@
-# Two Number Addition Service - Test Services
+# Two Number Addition Service
 
 A small FastAPI backend plus a webpage that calls it over HTTP.
 
