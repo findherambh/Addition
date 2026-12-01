@@ -1,4 +1,4 @@
-# Two Number Addition Service
+# Two Number Addition Service - Test Services
 
 A small FastAPI backend plus a webpage that calls it over HTTP.
 
@@ -53,4 +53,4 @@ Replace `YOUR-SERVICE` with the actual hostname assigned by your hosting provide
 
 ## Before production
 
-This demo intentionally has no authentication, quotas, or abuse protection. If you expose it publicly, add rate limiting and monitoring. Restrict `allow_origins` in `main.py` to your frontend's origin if you host the frontend separately. If the same service serves the webpage and API, same-origin requests work without broad CORS access.
+This demo intentionally has no authentication, quotas, or abuse protection. If you are expose it publicly, add rate limiting and monitoring. Restrict `allow_origins` in `main.py` to your frontend's origin if you host the frontend separately. If the same service serves the webpage and API, same-origin requests work without broad CORS access.
